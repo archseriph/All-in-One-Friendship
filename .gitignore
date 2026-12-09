@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# Editor and IDE files
+.vs/
+*.user
+.claude/
+
+# Release packages
+*.zip

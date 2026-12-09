@@ -1,0 +1,20 @@
+{
+  "Name": "All-in-One Friendship",
+  "Author": "archseriph",
+  "Version": "0.6.1",
+  "Description": "All-in-one friendship overhaul. Full control over gains, decay, multipliers, witness bonuses, gift decline, social spillover, per-NPC customization, and cross-mod compatibility.",
+  "UniqueID": "archseriph.AllinOneFriendship",
+  "EntryDll": "AllinOneFriendship.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "IsRequired": false
+    },
+    {
+      "UniqueID": "Shekurika.NegativeHearts",
+      "IsRequired": false
+    }
+  ]
+}

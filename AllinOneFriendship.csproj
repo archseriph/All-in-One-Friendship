@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>AllinOneFriendship</AssemblyName>
+    <RootNamespace>AllinOneFriendship</RootNamespace>
+    <Nullable>enable</Nullable>
+    <LangVersion>10.0</LangVersion>
+    <EnableModDeploy>false</EnableModDeploy>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!--
+      Pathoschild.Stardew.ModBuildConfig v4.x:
+        - auto-detects the game from Steam / GOG / Xbox Game Pass
+        - adds StardewModdingAPI, StardewValley, MonoGame references
+        - copies mod files to Mods\AllinOneFriendship after every build
+        - creates a versioned release zip automatically
+      Override the detected path by setting the GamePath MSBuild property or the
+      STARDEW_VALLEY environment variable before building.
+    -->
+    <PackageReference Include="Pathoschild.Stardew.ModBuildConfig" Version="4.*" />
+
+    <!-- 0Harmony is bundled with SMAPI but not auto-referenced by ModBuildConfig -->
+    <Reference Include="0Harmony">
+      <HintPath>$(GamePath)\smapi-internal\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!--
+    Content files: copied to the build output directory so ModBuildConfig
+    includes them in BOTH the Mods-folder deploy and the release zip on
+    every build (Debug and Release alike).
+  -->
+  <ItemGroup>
+    <None Include="social_circles.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Include="i18n\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,229 @@
+{
+  "section.friendship_gain": "Friendship Gain",
+  "section.friendship_gain.desc": "Points awarded for positive interactions. Set to 0 to disable any individual trigger.",
+  
+  "section.friendship_loss": "Friendship Loss",
+  "section.friendship_loss.desc": "Points deducted for negative interactions or inactivity.",
+  
+  "section.decay_behaviour": "Decay Behaviour",
+  "section.decay_behaviour.desc": "Control how friendship decays over time when you don't interact with NPCs.",
+  
+  "section.category_multipliers": "Per-Category Multipliers",
+  "section.category_multipliers.desc": "These multiply all gains or losses for each NPC category. 1.0 = vanilla, 0.5 = half, 2.0 = double.",
+  
+  "section.witness_family": "Witness & Social Bonuses",
+  "section.witness_family.desc": "Features that affect NPCs beyond the one you directly interact with, including family and friend spillover.",
+  
+  "section.gift_decline": "Gift Decline",
+  "section.gift_decline.desc": "NPCs gradually become less pleased by the same repeated gift, simulating gift fatigue.",
+  
+  "section.polyamory": "PolyamorySweet Compatibility",
+  "section.polyamory.desc": "Settings for compatibility with the PolyamorySweet mod.",
+  
+  "section.cheats": "Max Hearts and Cheat Options",
+  "section.cheats.desc": "Options that significantly alter game balance.",
+  
+  "section.debugging": "Debugging",
+  "section.debugging.desc": "Logging options for troubleshooting.",
+
+  "option.talk_points": "Talking",
+  "option.talk_points.desc": "Points gained when talking to an NPC once per day. Vanilla default: +20",
+  
+  "option.talk_busy_points": "Talking while NPC is busy",
+  "option.talk_busy_points.desc": "Points gained when talking to an NPC who is engaged in an activity. Vanilla default: +10. Set to 0 for no gain, or enable Busy talk penalty to make it a loss.",
+  
+  "option.busy_penalty_enabled": "Busy talk penalty",
+  "option.busy_penalty_enabled.desc": "When enabled, talking to an NPC while they are busy will subtract friendship points. Uses the Busy talk penalty points value.",
+  
+  "option.busy_penalty_points": "Busy talk penalty points",
+  "option.busy_penalty_points.desc": "Points subtracted when talking to a busy NPC if penalty is enabled. Default: 10",
+  
+  "option.gift_loved": "Loved gift",
+  "option.gift_loved.desc": "Base points for giving an NPC a gift they love. Vanilla default: +80",
+  
+  "option.gift_liked": "Liked gift",
+  "option.gift_liked.desc": "Base points for giving an NPC a gift they like. Vanilla default: +45",
+  
+  "option.gift_neutral": "Neutral gift",
+  "option.gift_neutral.desc": "Base points for giving an NPC a gift they feel neutral about. Vanilla default: +20",
+  
+  "option.birthday_mult": "Birthday gift multiplier",
+  "option.birthday_mult.desc": "Multiplied onto the base gift value on an NPC birthday. Vanilla default: x8",
+  
+  "option.winterstar_mult": "Winter Star gift multiplier",
+  "option.winterstar_mult.desc": "Multiplied onto the base gift value during the Winter Star festival. Vanilla default: x5",
+  
+  "option.stardrop_tea_mult": "Stardrop Tea special multiplier",
+  "option.stardrop_tea_mult.desc": "Extra multiplier when Stardrop Tea is the birthday or Winter Star gift. Vanilla default: x3",
+  
+  "option.movie_outing": "Movie outing",
+  "option.movie_outing.desc": "Points gained when watching a movie with an NPC. Vanilla default: +200",
+  
+  "option.movie_snack": "Movie snack",
+  "option.movie_snack.desc": "Points gained when sharing a snack at the movies. Vanilla default: +25",
+  
+  "option.spouse_kiss": "First spouse kiss daily",
+  "option.spouse_kiss.desc": "Points gained from the first morning kiss with your spouse. Vanilla default: +10",
+  
+  "option.heart_event_modifier": "Enable heart-event choice modifier",
+  "option.heart_event_modifier.desc": "Apply bonus or penalty multipliers based on heart event choices.",
+  
+  "option.heart_event_correct_mult": "Correct heart-event choice multiplier",
+  "option.heart_event_correct_mult.desc": "Multiplier for correct heart event responses. Default: x1.5",
+  
+  "option.heart_event_wrong_mult": "Incorrect heart-event choice multiplier",
+  "option.heart_event_wrong_mult.desc": "Multiplier for incorrect heart event responses. Default: x0.5",
+
+  "option.decay_per_day": "Decay per day",
+  "option.decay_per_day.desc": "Points lost per day when you do not talk to an NPC. Vanilla default: 2",
+  
+  "option.gifts_per_week": "Gifts required per week",
+  "option.gifts_per_week.desc": "Gifts needed weekly to avoid the no-gift penalty. Default: 1",
+  
+  "option.no_gift_penalty": "No-gift weekly penalty",
+  "option.no_gift_penalty.desc": "Points deducted on Sunday if gift quota not met. Default: 20",
+  
+  "option.missed_birthday_penalty": "Missed birthday penalty",
+  "option.missed_birthday_penalty.desc": "Points deducted if no gift given on NPC birthday. Default: 80",
+  
+  "option.disliked_penalty": "Disliked gift penalty",
+  "option.disliked_penalty.desc": "Points deducted for a disliked gift. Vanilla default: 20",
+  
+  "option.hated_penalty": "Hated gift penalty",
+  "option.hated_penalty.desc": "Points deducted for a hated gift. Vanilla default: 40",
+  
+  "option.slingshot_penalty": "Slingshot hit penalty",
+  "option.slingshot_penalty.desc": "Points deducted for hitting an NPC with a slingshot. Vanilla default: 30",
+
+  "option.decay_stops_at_cap": "Decay stops at cap",
+  "option.decay_stops_at_cap.desc": "Vanilla behavior: decay halts at friendship cap. 10 hearts for non-romanceable, 8 for romanceable before bouquet.",
+  
+  "option.decay_never_stops": "Decay never stops",
+  "option.decay_never_stops.desc": "Decay continues even at max hearts. Overrides stops at cap.",
+  
+  "option.disable_decay": "Disable all decay",
+  "option.disable_decay.desc": "Friendship can only increase, never decrease from inactivity.",
+  
+  "option.pet_decay": "Pet friendship decays",
+  "option.pet_decay.desc": "Apply daily decay to pet friendship. Vanilla: pets do not decay.",
+  
+  "option.farm_animal_decay": "Farm animal friendship decays",
+  "option.farm_animal_decay.desc": "Apply daily decay to farm animal friendship (cows, chickens, etc.). Vanilla: farm animals do not decay.",
+  
+  "option.decay_stops_at_hearts": "Stop decay at heart level",
+  "option.decay_stops_at_hearts.desc": "Set a heart level threshold (1-14) at which friendship decay stops. NPCs at or above this heart level will not decay. Set to 0 to disable.",
+
+  "option.category_gain": "{{category}} gain multiplier",
+  "option.category_gain.desc": "Gain multiplier for {{category}} NPCs. 1.0 = default, 2.0 = double.",
+  
+  "option.category_loss": "{{category}} loss multiplier",
+  "option.category_loss.desc": "Loss multiplier for {{category}} NPCs. 1.0 = default, 2.0 = double.",
+  
+  "category.married": "Married",
+  "category.married.desc": "Your spouse.",
+  
+  "category.romanceable_high": "Romanceable 8+ hearts",
+  "category.romanceable_high.desc": "Datable NPCs with 8+ hearts after bouquet.",
+  
+  "category.romanceable_low": "Romanceable under 8 hearts",
+  "category.romanceable_low.desc": "Datable NPCs with under 8 hearts before bouquet.",
+  
+  "category.nonromanceable_high": "Non-romanceable 8+ hearts",
+  "category.nonromanceable_high.desc": "Non-datable NPCs with 8+ hearts.",
+  
+  "category.nonromanceable_low": "Non-romanceable under 8 hearts",
+  "category.nonromanceable_low.desc": "Non-datable NPCs with under 8 hearts.",
+  
+  "category.pet": "Pet",
+  "category.pet.desc": "Your dog or cat.",
+
+  "option.witness_enabled": "Enable witness bonus",
+  "option.witness_enabled.desc": "NPCs nearby when you interact with another NPC also gain friendship.",
+  
+  "option.witness_radius": "Witness radius in tiles",
+  "option.witness_radius.desc": "How close an NPC must be to count as a witness. Default: 5 tiles.",
+  
+  "option.witness_points": "Witness bonus points",
+  "option.witness_points.desc": "Points each witness gains. Default: 5",
+  
+  "option.witness_exponential": "Stack witness bonus exponentially",
+  "option.witness_exponential.desc": "Each additional witness adds exponentially more points.",
+
+  "option.social_spillover_enabled": "Enable social spillover",
+  "option.social_spillover_enabled.desc": "When you befriend an NPC, their friends and family also gain friendship points, similar to Friend of a Friend. The bonus scales with your heart level with the NPC.",
+  
+  "option.social_spillover_difficulty": "Social spillover difficulty",
+  "option.social_spillover_difficulty.desc": "Controls the magnitude of spillover bonuses. Easy = consistent generous bonuses. Normal = scaling bonuses based on heart level. Hard = smaller scaling bonuses.",
+  "difficulty.easy": "Easy",
+  "difficulty.normal": "Normal",
+  "difficulty.hard": "Hard",
+  
+  "option.family_gift_bonus_enabled": "Enable family gift bonus",
+  "option.family_gift_bonus_enabled.desc": "Family members gain friendship when you gift their relative. Note: Social spillover includes this effect with heart-level scaling.",
+  
+  "option.family_gift_bonus_points": "Family gift bonus points",
+  "option.family_gift_bonus_points.desc": "Points each family member gains. Default: 10. Only used if Social spillover is disabled.",
+  
+  "option.family_birthday_bonus": "Family bonus on birthday gifts too",
+  "option.family_birthday_bonus.desc": "Family members also get the bonus on birthday gifts.",
+  
+  "option.family_spillover_loss_enabled": "Enable family spillover losses",
+  "option.family_spillover_loss_enabled.desc": "Family members lose friendship when you miss a birthday or skip talking all week.",
+  
+  "option.family_missed_birthday_spillover": "Family missed birthday spillover",
+  "option.family_missed_birthday_spillover.desc": "Points family members lose when you miss a birthday. Default: 20",
+  
+  "option.family_no_talk_spillover": "Family no-talk weekly spillover",
+  "option.family_no_talk_spillover.desc": "Points family members lose when you do not talk to an NPC all week. Default: 5",
+  
+  "option.festival_bonus_enabled": "Enable festival attendance bonus",
+  "option.festival_bonus_enabled.desc": "All NPCs at a festival gain friendship the next morning.",
+  
+  "option.festival_bonus_points": "Festival attendance points",
+  "option.festival_bonus_points.desc": "Points all festival NPCs gain. Default: 10",
+  
+  "option.notify_bonuses": "Show notification for bonuses",
+  "option.notify_bonuses.desc": "Display on-screen messages when spillover bonuses are applied.",
+
+  "option.gift_decline_enabled": "Enable gift decline",
+  "option.gift_decline_enabled.desc": "NPCs become less enthusiastic about repeated gifts over time.",
+  
+  "option.gift_decline_reset_days": "Reset interval in days",
+  "option.gift_decline_reset_days.desc": "Days until gift fatigue resets. 0 = never. Default: 112",
+  
+  "option.gift_decline_max_deviation": "Maximum taste deviation",
+  "option.gift_decline_max_deviation.desc": "How far taste can drop. 2 = loved can drop to neutral. Default: 2",
+  
+  "option.gift_decline_reduce_after": "Gifts before taste drops",
+  "option.gift_decline_reduce_after.desc": "Gifts required before taste starts declining. Default: 3",
+  
+  "option.gift_decline_shared_mp": "Shared drift in multiplayer",
+  "option.gift_decline_shared_mp.desc": "One player gift causing drift affects all players.",
+
+  "option.poly_married_mult": "Poly spouses use Married multiplier",
+  "option.poly_married_mult.desc": "All PolyamorySweet spouses share Married multipliers.",
+  
+  "option.poly_multi_kiss": "Count multiple spouse kisses",
+  "option.poly_multi_kiss.desc": "Each poly spouse kiss counts for friendship.",
+
+  "option.spouse_max_hearts": "Spouse max hearts",
+  "option.spouse_max_hearts.desc": "Maximum hearts for married NPCs. Vanilla: 14. Max: 20.",
+  
+  "option.blue_jazz_enabled": "Enable Blue Jazz cheat item",
+  "option.blue_jazz_enabled.desc": "Giving Blue Jazz grants a large friendship bonus.",
+  
+  "option.blue_jazz_points": "Blue Jazz friendship grant",
+  "option.blue_jazz_points.desc": "Points granted by Blue Jazz. 2500 = 10 hearts. Default: 2500",
+
+  "option.logging": "Friendship logging",
+  "option.logging.desc": "None = no logging. Daily = overnight events only. Immediate = all interactions.",
+  "logging.none": "None",
+  "logging.daily": "Daily - overnight events",
+  "logging.immediate": "Immediate - all interactions",
+
+  "notify.witness": "{{witness}} noticed your friendship with {{target}}",
+  "notify.family_gift": "{{family}} appreciated your gift to {{target}}",
+  "notify.family_loss": "{{family}} was disappointed you neglected {{target}}",
+  "notify.festival": "The festival left everyone feeling closer!",
+  "notify.spillover": "Your friendship with {{target}} impressed {{friend}}"
+}
